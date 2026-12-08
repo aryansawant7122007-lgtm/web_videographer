@@ -25,7 +25,6 @@ export function App() {
   );
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
   const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
-  const [selectedProject, setSelectedProject] = useState<string | null>(null);
   const [selectedService, setSelectedService] = useState<string | null>(null);
 
   useEffect(() => {
@@ -59,12 +58,6 @@ export function App() {
     scrollToContact();
   };
 
-  const handleProjectInquire = (projectTitle: string) => {
-    setSelectedProject(projectTitle);
-    setActiveProject(null);
-    scrollToContact();
-  };
-
   return (
     <div className="relative min-h-screen text-[#111111]">
       <BackgroundVideo />
@@ -83,10 +76,10 @@ export function App() {
         <FAQ />
         <Contact
           selectedPackage={selectedPackage}
-          selectedProject={selectedProject}
+          selectedProject={null}
           selectedService={selectedService}
           onClearPackage={() => setSelectedPackage(null)}
-          onClearProject={() => setSelectedProject(null)}
+          onClearProject={() => {}}
         />
       </main>
 
@@ -99,8 +92,6 @@ export function App() {
       <ProjectModal
         project={activeProject}
         onClose={() => setActiveProject(null)}
-        onSelectProject={setActiveProject}
-        onInquireProject={handleProjectInquire}
       />
     </div>
   );
