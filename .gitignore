@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vercel/
+
+# Local environment secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Raw camera originals (>100MB files; web-optimized assets live in public/media/)
+sample_video/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
