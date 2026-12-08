@@ -1,4 +1,3 @@
-import { ArrowRight } from 'lucide-react';
 import { Container } from './ui/Container';
 
 export function Hero() {
@@ -47,14 +46,9 @@ export function Hero() {
           <div className="flex flex-wrap items-center gap-3">
             <a
               href="#selected-work"
-              className="group inline-flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118]"
+              className="rounded-sm bg-[#000000] px-6 py-4 text-xs font-bold tracking-[0.14em] text-[#FFFFFF] uppercase transition-colors duration-200 hover:bg-[#222222] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118]"
             >
-              <span className="rounded-sm bg-[#111111] px-6 py-4 text-xs font-semibold tracking-[0.14em] text-[#F3ECE0] uppercase transition-colors duration-200 group-hover:bg-[#2a2826]">
-                View My Work
-              </span>
-              <span className="flex h-[48px] w-[48px] items-center justify-center rounded-sm bg-[#F26118] text-[#F3ECE0] transition-transform duration-200 group-hover:translate-x-0.5">
-                <ArrowRight className="h-4 w-4" />
-              </span>
+              View My Work
             </a>
 
             <a
