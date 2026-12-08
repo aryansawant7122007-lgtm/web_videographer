@@ -109,16 +109,16 @@ export function Contact({
           <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:items-start">
             {/* Left Column: Heading + WhatsApp Brief Form */}
             <div className="lg:col-span-7">
-              <p className="mb-5 text-xs font-medium tracking-[0.22em] text-[#F26118] uppercase">
+              <p className="mb-5 text-xs font-bold tracking-[0.22em] text-[#F26118] uppercase sm:text-sm">
                 Contact
               </p>
-              <h2 className="font-display text-4xl leading-[1.02] font-semibold tracking-tight text-[#F3ECE0] sm:text-6xl">
+              <h2 className="font-display text-4xl leading-[1.02] font-bold tracking-tight text-[#F3ECE0] sm:text-6xl">
                 Let&apos;s make something{' '}
-                <span className="font-serif-editorial font-normal italic text-[#D9C3A5]">
+                <span className="font-serif-editorial font-semibold italic text-[#D9C3A5]">
                   move.
                 </span>
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-[#D9C3A5]/85">
+              <p className="mt-5 max-w-xl text-base leading-relaxed font-medium text-[#D9C3A5]/90 sm:text-lg">
                 Fill in your project details below to send a prefilled enquiry
                 directly on WhatsApp.
               </p>

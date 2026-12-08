@@ -9,14 +9,14 @@ export function Hero() {
     >
       {/* Top-Left Headline Block (matching reference layout) */}
       <Container className="relative z-10">
-        <div className="max-w-4xl">
-          <p className="mb-4 text-xs font-medium tracking-[0.2em] text-[#4D4842] uppercase">
+        <div className="max-w-5xl">
+          <p className="mb-4 text-xs font-bold tracking-[0.2em] text-[#4D4842] uppercase sm:text-sm">
             Aryan Sawant — Filmmaker &amp; Visual Storyteller
           </p>
-          <h1 className="font-display text-5xl leading-[1.02] font-medium tracking-[-0.03em] text-[#111111] sm:text-6xl md:text-7xl lg:text-[5.25rem]">
+          <h1 className="font-display text-5xl leading-[1.0] font-bold tracking-[-0.03em] text-[#111111] sm:text-7xl md:text-[5.25rem] lg:text-[6.25rem]">
             Every frame has
             <br />a{' '}
-            <span className="font-serif-editorial font-normal italic">
+            <span className="font-serif-editorial font-semibold italic">
               feeling.
             </span>
           </h1>
@@ -26,8 +26,8 @@ export function Hero() {
       {/* Bottom Row: Subcopy Left + Split CTA Right (matching reference layout) */}
       <Container className="relative z-10 mt-auto pt-16">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
-          <div className="max-w-md space-y-4">
-            <p className="text-sm leading-relaxed font-normal text-[#111111]/90 sm:text-base">
+          <div className="max-w-lg space-y-4">
+            <p className="text-base leading-relaxed font-semibold text-[#111111]/95 sm:text-lg">
               Filmmaker &amp; visual storyteller crafting atmospheric shoots,
               cinematography, and edits built to linger.
             </p>
@@ -35,7 +35,7 @@ export function Hero() {
             <a
               href="#editorial-intro"
               aria-label="Scroll to introduction"
-              className="inline-flex items-center gap-3 text-[11px] font-medium tracking-[0.2em] text-[#4D4842] uppercase transition-colors hover:text-[#111111]"
+              className="inline-flex items-center gap-3 text-xs font-bold tracking-[0.2em] text-[#4D4842] uppercase transition-colors hover:text-[#111111]"
             >
               <span className="relative block h-6 w-[1px] overflow-hidden bg-[#111111]/25">
                 <span className="animate-scroll-line absolute inset-x-0 top-0 h-1/2 bg-[#F26118]" />

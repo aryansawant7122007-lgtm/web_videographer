@@ -45,13 +45,13 @@ export function Packages({ selectedPackage, onSelectPackage }: PackagesProps) {
                 }`}
               >
                 <div>
-                  <p className="text-xs font-medium tracking-[0.2em] text-[#F26118] uppercase">
+                  <p className="text-xs font-bold tracking-[0.2em] text-[#F26118] uppercase">
                     {pkg.tagline}
                   </p>
-                  <h3 className="font-display mt-3 text-2xl font-semibold tracking-tight text-[#111111] sm:text-3xl">
+                  <h3 className="font-display mt-3 text-2xl font-bold tracking-tight text-[#111111] sm:text-3xl">
                     {pkg.name}
                   </h3>
-                  <p className="mt-4 text-sm leading-relaxed text-[#4D4842] sm:text-base">
+                  <p className="mt-4 text-sm leading-relaxed font-medium text-[#4D4842] sm:text-base">
                     {pkg.description}
                   </p>
 

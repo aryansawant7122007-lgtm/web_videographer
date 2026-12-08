@@ -77,14 +77,14 @@ export function SelectedWork({ onSelectProject }: SelectedWorkProps) {
 
                   <div className="mt-4 flex items-baseline justify-between gap-4 border-b border-[#111111]/12 pb-4">
                     <div>
-                      <h3 className="font-display text-lg font-semibold tracking-tight text-[#111111] transition-colors duration-200 group-hover:text-[#F26118] sm:text-xl">
+                      <h3 className="font-display text-xl font-bold tracking-tight text-[#111111] transition-colors duration-200 group-hover:text-[#F26118] sm:text-2xl">
                         {project.title}
                       </h3>
-                      <p className="mt-1 text-xs tracking-[0.12em] text-[#4D4842] uppercase">
+                      <p className="mt-1 text-xs font-semibold tracking-[0.12em] text-[#4D4842] uppercase">
                         {project.category} · {project.role}
                       </p>
                     </div>
-                    <span className="shrink-0 text-xs font-medium tracking-[0.14em] text-[#4D4842]">
+                    <span className="shrink-0 text-xs font-bold tracking-[0.14em] text-[#4D4842]">
                       {project.year}
                     </span>
                   </div>

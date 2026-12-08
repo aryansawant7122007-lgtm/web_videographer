@@ -47,7 +47,7 @@ export function FAQ() {
                       onClick={() => toggle(item.id)}
                       className="flex w-full cursor-pointer items-center justify-between gap-4 py-6 text-left transition-colors hover:text-[#F26118]"
                     >
-                      <span className="font-display text-lg font-medium tracking-tight text-[#111111] sm:text-xl">
+                      <span className="font-display text-lg font-bold tracking-tight text-[#111111] sm:text-xl">
                         {item.question}
                       </span>
                       <span className="flex h-8 w-8 shrink-0 items-center justify-center text-[#111111] transition-transform duration-300">
@@ -68,7 +68,7 @@ export function FAQ() {
                       }`}
                     >
                       <div className="overflow-hidden">
-                        <p className="pb-6 pr-8 text-sm leading-relaxed text-[#4D4842] sm:text-base">
+                        <p className="pb-6 pr-8 text-sm leading-relaxed font-medium text-[#4D4842] sm:text-base">
                           {item.answer}
                         </p>
                       </div>

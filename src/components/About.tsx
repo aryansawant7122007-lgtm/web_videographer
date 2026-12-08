@@ -23,17 +23,17 @@ export function About() {
           </div>
 
           <div className="lg:col-span-7">
-            <p className="mb-4 text-xs font-medium tracking-[0.22em] text-[#F26118] uppercase">
+            <p className="mb-4 text-xs font-bold tracking-[0.22em] text-[#F26118] uppercase sm:text-sm">
               About Me
             </p>
-            <h2 className="font-display text-3xl leading-[1.06] font-semibold tracking-tight text-[#111111] sm:text-5xl">
+            <h2 className="font-display text-4xl leading-[1.04] font-bold tracking-tight text-[#111111] sm:text-5xl lg:text-6xl">
               Hey, I&apos;m{' '}
-              <span className="font-serif-editorial font-normal italic">
+              <span className="font-serif-editorial font-semibold italic">
                 Aryan.
               </span>
             </h2>
 
-            <div className="mt-7 space-y-5 text-base leading-relaxed text-[#4D4842] sm:text-lg">
+            <div className="mt-7 space-y-5 text-base leading-relaxed font-medium text-[#4D4842] sm:text-lg">
               <p>
                 I&apos;m a filmmaker and visual storyteller drawn to the quiet
                 details that give a scene its weight—how light shifts across a room,

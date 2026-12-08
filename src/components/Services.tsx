@@ -56,10 +56,10 @@ export function Services({ onInquireService }: ServicesProps) {
                       className="mt-3.5 h-2 w-2 shrink-0 rounded-full bg-[#F26118] sm:mt-4"
                     />
                     <div>
-                      <h3 className="font-display text-2xl font-semibold tracking-tight text-[#111111] transition-colors group-hover:text-[#F26118] sm:text-3xl lg:text-4xl">
+                      <h3 className="font-display text-2xl font-bold tracking-tight text-[#111111] transition-colors group-hover:text-[#F26118] sm:text-3xl lg:text-4xl">
                         {service.title}
                       </h3>
-                      <p className="mt-1.5 max-w-xl text-sm text-[#4D4842] sm:text-base">
+                      <p className="mt-1.5 max-w-xl text-sm font-medium text-[#4D4842] sm:text-base">
                         {service.shortDescription}
                       </p>
                     </div>

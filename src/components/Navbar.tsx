@@ -43,9 +43,9 @@ export function Navbar() {
           <a
             href="#hero"
             onClick={handleLinkClick}
-            className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-base font-semibold tracking-tight text-[#111111] transition-opacity hover:opacity-75"
+            className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight text-[#111111] transition-opacity hover:opacity-75"
           >
-            <Aperture className="h-5 w-5 text-[#111111]" strokeWidth={1.75} />
+            <Aperture className="h-5 w-5 text-[#111111]" strokeWidth={2} />
             <span className="font-display">Aryan Sawant</span>
           </a>
 
@@ -56,7 +56,7 @@ export function Navbar() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="whitespace-nowrap rounded-sm px-2 py-2 text-[11px] font-medium tracking-[0.12em] text-[#111111] uppercase transition-colors duration-200 hover:bg-[#111111]/5 hover:text-[#F26118] lg:px-3 lg:tracking-[0.14em]"
+                    className="whitespace-nowrap rounded-sm px-2 py-2 text-xs font-semibold tracking-[0.12em] text-[#111111] uppercase transition-colors duration-200 hover:bg-[#111111]/5 hover:text-[#F26118] lg:px-3 lg:tracking-[0.14em]"
                   >
                     {link.label}
                   </a>
@@ -66,7 +66,7 @@ export function Navbar() {
 
             <a
               href="#contact"
-              className="whitespace-nowrap rounded-sm bg-[#F26118] px-3.5 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-[#F3ECE0] uppercase transition-colors duration-200 hover:bg-[#d95210] lg:px-4 lg:tracking-[0.14em]"
+              className="whitespace-nowrap rounded-sm bg-[#F26118] px-3.5 py-2.5 text-xs font-bold tracking-[0.12em] text-[#F3ECE0] uppercase transition-colors duration-200 hover:bg-[#d95210] lg:px-4 lg:tracking-[0.14em]"
             >
               Let&apos;s Work Together
             </a>
