@@ -14,7 +14,7 @@ export function Packages({ selectedPackage, onSelectPackage }: PackagesProps) {
   return (
     <section
       id="packages"
-      className="border-t border-[#111111]/12 bg-[#D9C3A5]/55 py-20 sm:py-28 lg:py-32"
+      className="border-t border-[#111111]/12 bg-[#D9C3A5]/45 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
     >
       <Container>
         <Reveal>
@@ -38,7 +38,7 @@ export function Packages({ selectedPackage, onSelectPackage }: PackagesProps) {
             return (
               <article
                 key={pkg.id}
-                className={`flex flex-col justify-between border bg-[#F3ECE0] p-7 transition-colors duration-300 sm:p-9 ${
+                className={`flex flex-col justify-between border bg-[#F3ECE0]/88 p-7 backdrop-blur-sm transition-colors duration-300 sm:p-9 ${
                   isSelected
                     ? 'border-[#F26118]'
                     : 'border-[#111111]/15 hover:border-[#111111]/40'

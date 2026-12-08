@@ -12,7 +12,7 @@ export function SelectedWork({ onSelectProject }: SelectedWorkProps) {
   return (
     <section
       id="selected-work"
-      className="bg-[#F3ECE0] py-20 sm:py-28 lg:py-32"
+      className="bg-[#F3ECE0]/40 py-20 backdrop-blur-[1px] sm:py-28 lg:py-32"
     >
       <Container>
         <Reveal>

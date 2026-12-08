@@ -102,7 +102,7 @@ export function Contact({
   return (
     <section
       id="contact"
-      className="border-t border-[#111111]/12 bg-[#111111] py-24 text-[#F3ECE0] sm:py-32"
+      className="border-t border-[#111111]/12 bg-[#111111]/84 py-24 text-[#F3ECE0] backdrop-blur-sm sm:py-32"
     >
       <Container>
         <Reveal>

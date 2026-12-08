@@ -1,68 +1,12 @@
-import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { HERO_MEDIA } from '../data/portfolio';
 import { Container } from './ui/Container';
 
 export function Hero() {
-  const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
-    typeof window !== 'undefined'
-      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      : false
-  );
-  const [videoFailed, setVideoFailed] = useState(false);
-
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const onChange = (e: MediaQueryListEvent) => setPrefersReducedMotion(e.matches);
-    mq.addEventListener('change', onChange);
-    return () => mq.removeEventListener('change', onChange);
-  }, []);
-
-  const showFallbackImage = prefersReducedMotion || videoFailed;
-
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-[#F3ECE0] pt-28 pb-10 text-[#111111] sm:pt-32 sm:pb-12"
+      className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-transparent pt-28 pb-10 text-[#111111] sm:pt-32 sm:pb-12"
     >
-      {/* Background Video or Fallback Image with Warm Editorial Wash */}
-      <div className="absolute inset-0 z-0">
-        {showFallbackImage ? (
-          <img
-            src={HERO_MEDIA.posterSrc}
-            alt="Aryan Sawant cinematic showreel still"
-            className="h-full w-full object-cover"
-          />
-        ) : (
-          <video
-            className="h-full w-full object-cover"
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster={HERO_MEDIA.posterSrc}
-            onError={() => setVideoFailed(true)}
-            aria-hidden="true"
-          >
-            <source src={HERO_MEDIA.videoSrc} type="video/mp4" />
-          </video>
-        )}
-
-        {/* Warm cream/sand editorial overlay matching reference readability */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-[#F3ECE0]/45"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-[#F3ECE0]/90 via-[#F3ECE0]/50 to-transparent"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#F3ECE0]/88 via-[#F3ECE0]/40 to-transparent"
-        />
-      </div>
-
       {/* Top-Left Headline Block (matching reference layout) */}
       <Container className="relative z-10">
         <div className="max-w-4xl">
@@ -101,7 +45,6 @@ export function Hero() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            {/* Reference split button: Dark rectangle + Accent orange arrow box */}
             <a
               href="#selected-work"
               className="group inline-flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118]"

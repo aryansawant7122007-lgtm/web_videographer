@@ -5,7 +5,7 @@ export function EditorialIntro() {
   return (
     <section
       id="editorial-intro"
-      className="border-b border-[#111111]/12 bg-[#F3ECE0] py-20 sm:py-28 lg:py-32"
+      className="border-b border-[#111111]/12 bg-[#F3ECE0]/45 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
     >
       <Container>
         <Reveal>

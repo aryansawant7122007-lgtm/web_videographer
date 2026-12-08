@@ -43,9 +43,9 @@ export interface FAQItem {
 }
 
 export const HERO_MEDIA = {
-  videoSrc: '/media/videos/project_2.mp4',
-  posterSrc: '/media/posters/project_2.webp',
-  originalFile: 'sample_video/project_2.MOV',
+  videoSrc: '/media/videos/hero-waves.mp4',
+  posterSrc: '/media/posters/hero-waves.webp',
+  originalFile: 'generated-from-uploaded-wave-image',
 };
 
 export const ABOUT_MEDIA = {

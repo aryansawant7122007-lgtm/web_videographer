@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { ProjectItem } from './data/portfolio';
+import { BackgroundVideo } from './components/BackgroundVideo';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { EditorialIntro } from './components/EditorialIntro';
@@ -64,10 +65,11 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F3ECE0] text-[#111111]">
+    <div className="relative min-h-screen text-[#111111]">
+      <BackgroundVideo />
       <Navbar />
 
-      <main>
+      <main className="relative z-10">
         <Hero />
         <EditorialIntro />
         <SelectedWork onSelectProject={setActiveProject} />
@@ -87,7 +89,9 @@ export function App() {
         />
       </main>
 
-      <Footer />
+      <div className="relative z-10">
+        <Footer />
+      </div>
 
       <ProjectModal
         project={activeProject}
