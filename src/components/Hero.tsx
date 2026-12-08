@@ -4,7 +4,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-transparent pt-28 pb-24 text-[#111111] sm:pt-32 sm:pb-24"
+      className="relative flex w-full flex-col justify-start overflow-hidden bg-transparent pt-24 pb-12 text-[#111111] md:min-h-screen md:justify-between md:pt-32 md:pb-24"
     >
       {/* Top-Left Headline Block (matching reference layout) */}
       <Container className="relative z-10">
@@ -23,7 +23,7 @@ export function Hero() {
       </Container>
 
       {/* Bottom Row: Subcopy Left + Split CTA Right (matching reference layout) */}
-      <Container className="relative z-10 mt-auto pt-16">
+      <Container className="relative z-10 mt-8 md:mt-auto md:pt-16">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div className="max-w-lg space-y-4">
             <p className="text-base leading-relaxed font-semibold text-[#111111]/95 sm:text-lg">
