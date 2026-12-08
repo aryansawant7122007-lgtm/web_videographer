@@ -321,7 +321,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq-5',
     question: 'How can someone book a project?',
     answer:
-      'Use the "Start a Project" section below or select a package in Choose Your Frame to share your idea, timeline, and preferred format.',
+      'Use the "BOOK A SHOOT" section below or select a package in Choose Your Frame to share your idea, timeline, and preferred format.',
   },
 ];
 
