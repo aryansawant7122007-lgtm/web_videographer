@@ -23,11 +23,10 @@ export const BUDGET_RANGES = [
 /**
  * Central configurable contact settings.
  * Set VITE_WHATSAPP_NUMBER in your environment (international format without + or spaces,
- * e.g. 919876543210) or replace the fallback value below.
+ * e.g. 918380909799) or update the default below.
  */
 export const CONTACT_CONFIG = {
   whatsappNumber: (import.meta.env.VITE_WHATSAPP_NUMBER as string | undefined) || '918380909799',
-  emailPlaceholder: 'hello@aryansawant.example',
   instagramHandle: '@aryansawant',
   instagramUrl: '#contact',
 } as const;
@@ -42,7 +41,7 @@ export interface WhatsAppMessageParams {
 }
 
 /**
- * Builds the exact prefilled WhatsApp URL using https://wa.me/WHATSAPP_NUMBER.
+ * Builds the prefilled WhatsApp URL using https://wa.me/WHATSAPP_NUMBER.
  */
 export function buildWhatsAppUrl(params: WhatsAppMessageParams = {}): string {
   const cleanNumber = CONTACT_CONFIG.whatsappNumber.replace(/[^0-9]/g, '');
