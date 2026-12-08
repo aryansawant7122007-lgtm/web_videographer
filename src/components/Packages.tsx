@@ -14,7 +14,7 @@ export function Packages({ selectedPackage, onSelectPackage }: PackagesProps) {
   return (
     <section
       id="packages"
-      className="border-t border-[#111111]/12 bg-[#D9C3A5]/45 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
+      className="bg-[#F3ECE0]/40 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
     >
       <Container>
         <Reveal>

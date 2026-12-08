@@ -20,7 +20,7 @@ export function Services({ onInquireService }: ServicesProps) {
   return (
     <section
       id="services"
-      className="border-t border-[#111111]/12 bg-[#D9C3A5]/42 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
+      className="bg-[#F3ECE0]/40 py-20 backdrop-blur-[2px] sm:py-28 lg:py-32"
     >
       <Container>
         <Reveal>
@@ -53,7 +53,7 @@ export function Services({ onInquireService }: ServicesProps) {
                   <div className="flex items-start gap-4 sm:gap-6">
                     <span
                       aria-hidden="true"
-                      className="mt-3.5 h-2 w-2 shrink-0 rounded-full bg-[#F26118] sm:mt-4"
+                      className="mt-3.5 h-2 w-2 shrink-0 rounded-full bg-[#111111] transition-colors duration-200 group-hover:bg-[#F26118] sm:mt-4"
                     />
                     <div>
                       <h3 className="font-display text-2xl font-bold tracking-tight text-[#111111] transition-colors group-hover:text-[#F26118] sm:text-3xl lg:text-4xl">
