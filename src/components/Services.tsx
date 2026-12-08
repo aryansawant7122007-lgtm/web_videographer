@@ -37,12 +37,12 @@ export function Services({ onInquireService }: ServicesProps) {
           subtitle="Select any discipline below to explore how we can shape your story."
         />
 
-        <div className="mt-14 divide-y divide-[#111111]/15 border-y border-[#111111]/15">
+        <ul className="mt-14 divide-y divide-[#111111]/15 border-y border-[#111111]/15">
           {SERVICES.map((service: ServiceItem) => {
             const isOpen = openId === service.id;
 
             return (
-              <div key={service.id} className="group">
+              <li key={service.id} className="group list-none">
                 <button
                   type="button"
                   aria-expanded={isOpen}
@@ -50,10 +50,11 @@ export function Services({ onInquireService }: ServicesProps) {
                   onClick={() => toggle(service.id)}
                   className="flex w-full cursor-pointer items-center justify-between gap-4 py-6 text-left transition-colors hover:text-[#F26118] sm:py-8"
                 >
-                  <div className="flex items-center gap-5 sm:gap-8">
-                    <span className="text-xs font-medium tracking-[0.2em] text-[#4D4842]">
-                      {service.number}
-                    </span>
+                  <div className="flex items-start gap-4 sm:gap-6">
+                    <span
+                      aria-hidden="true"
+                      className="mt-3.5 h-2 w-2 shrink-0 rounded-full bg-[#F26118] sm:mt-4"
+                    />
                     <div>
                       <h3 className="font-display text-2xl font-semibold tracking-tight text-[#111111] transition-colors group-hover:text-[#F26118] sm:text-3xl lg:text-4xl">
                         {service.title}
@@ -139,10 +140,10 @@ export function Services({ onInquireService }: ServicesProps) {
                     </div>
                   </div>
                 )}
-              </div>
+              </li>
             );
           })}
-        </div>
+        </ul>
         </Reveal>
       </Container>
     </section>

@@ -230,22 +230,6 @@ export const SERVICES: ServiceItem[] = [
     inquiryLabel: 'Inquire about Cinematography',
   },
   {
-    id: 'content-creation',
-    number: '03',
-    title: 'Content Creation',
-    shortDescription:
-      'Vertical and widescreen stories shaped for modern audiences without losing cinematic craft.',
-    details: [
-      '9:16 vertical reels and 16:9 story cuts',
-      'Cohesive visual identity across deliverables',
-      'Pacing tailored to retain attention naturally',
-    ],
-    posterSrc: '/media/posters/project_1.webp',
-    videoSrc: '/media/videos/project_1.mp4',
-    aspect: 'portrait',
-    inquiryLabel: 'Inquire about Content Creation',
-  },
-  {
     id: 'video-editing',
     number: '04',
     title: 'Video Editing',
