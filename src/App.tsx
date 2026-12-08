@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import type { ProjectItem } from './data/portfolio';
 import { BackgroundVideo } from './components/BackgroundVideo';
 import { Navbar } from './components/Navbar';
+import { ScrollProgressCircle } from './components/ScrollProgressCircle';
 import { Hero } from './components/Hero';
 import { EditorialIntro } from './components/EditorialIntro';
 import { SelectedWork } from './components/SelectedWork';
@@ -92,6 +93,8 @@ export function App() {
       <div className="relative z-10">
         <Footer />
       </div>
+
+      <ScrollProgressCircle />
 
       <ProjectModal
         project={activeProject}

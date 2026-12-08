@@ -33,7 +33,7 @@ export function About() {
             <p className="mb-4 text-xs font-bold tracking-[0.22em] text-[#F26118] uppercase sm:text-sm">
               About Me
             </p>
-            <h2 className="font-display text-4xl leading-[1.04] font-bold tracking-tight text-[#111111] sm:text-5xl lg:text-6xl">
+            <h2 className="font-display pb-1.5 text-4xl leading-[1.12] font-bold tracking-tight text-[#111111] sm:text-5xl lg:text-6xl">
               Hey, I&apos;m{' '}
               <span className="font-serif-editorial font-semibold italic">
                 Aryan.

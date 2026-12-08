@@ -4,7 +4,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-transparent pt-28 pb-10 text-[#111111] sm:pt-32 sm:pb-12"
+      className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-transparent pt-28 pb-24 text-[#111111] sm:pt-32 sm:pb-24"
     >
       {/* Top-Left Headline Block (matching reference layout) */}
       <Container className="relative z-10">
@@ -12,7 +12,7 @@ export function Hero() {
           <p className="mb-4 text-xs font-bold tracking-[0.2em] text-[#4D4842] uppercase sm:text-sm">
             Aryan Sawant — Filmmaker &amp; Visual Storyteller
           </p>
-          <h1 className="font-display text-5xl leading-[1.0] font-bold tracking-[-0.03em] text-[#111111] sm:text-7xl md:text-[5.25rem] lg:text-[6.25rem]">
+          <h1 className="font-display pb-2 text-5xl leading-[1.12] font-bold tracking-[-0.03em] text-[#111111] sm:text-7xl md:text-[5.25rem] lg:text-[6.25rem]">
             Every frame has
             <br />a{' '}
             <span className="font-serif-editorial font-semibold italic">
@@ -53,9 +53,9 @@ export function Hero() {
 
             <a
               href="#contact"
-              className="rounded-sm border border-[#111111]/30 bg-[#F3ECE0]/70 px-5 py-4 text-xs font-semibold tracking-[0.14em] text-[#111111] uppercase backdrop-blur-sm transition-colors duration-200 hover:border-[#111111] hover:bg-[#F3ECE0]"
+              className="rounded-sm bg-[#F26118] px-6 py-4 text-xs font-bold tracking-[0.14em] text-[#FFFFFF] uppercase transition-colors duration-200 hover:bg-[#d95210] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118]"
             >
-              Let&apos;s Work Together
+              BOOK A SHOOT
             </a>
           </div>
         </div>

@@ -6,7 +6,6 @@ import {
   X,
 } from 'lucide-react';
 import {
-  BUDGET_RANGES,
   buildWhatsAppUrl,
   CONTACT_CONFIG,
   PROJECT_TYPES,
@@ -26,20 +25,21 @@ interface ContactProps {
 interface FormValues {
   fullName: string;
   projectType: string;
-  budget: string;
+  location: string;
   projectDetails: string;
 }
 
 interface FormErrors {
   fullName?: string;
   projectType?: string;
+  location?: string;
   projectDetails?: string;
 }
 
 const INITIAL_VALUES: FormValues = {
   fullName: '',
   projectType: '',
-  budget: '',
+  location: '',
   projectDetails: '',
 };
 
@@ -71,6 +71,9 @@ export function Contact({
     if (!values.projectType) {
       next.projectType = 'Please select a project type.';
     }
+    if (values.location.trim().length < 2) {
+      next.location = 'Please enter your shoot location or address.';
+    }
     if (values.projectDetails.trim().length < 10) {
       next.projectDetails = 'Please share at least 10 characters about your project.';
     }
@@ -80,7 +83,7 @@ export function Contact({
   const whatsappUrl = buildWhatsAppUrl({
     name: values.fullName,
     projectType: values.projectType,
-    budget: values.budget,
+    location: values.location,
     projectDetails: values.projectDetails,
     selectedPackage,
     selectedProject,
@@ -112,7 +115,7 @@ export function Contact({
               <p className="mb-5 text-xs font-bold tracking-[0.22em] text-[#F26118] uppercase sm:text-sm">
                 Contact
               </p>
-              <h2 className="font-display text-4xl leading-[1.02] font-bold tracking-tight text-[#F3ECE0] sm:text-6xl">
+              <h2 className="font-display pb-1.5 text-4xl leading-[1.12] font-bold tracking-tight text-[#F3ECE0] sm:text-6xl">
                 Let&apos;s make something{' '}
                 <span className="font-serif-editorial font-semibold italic text-[#D9C3A5]">
                   move.
@@ -228,27 +231,32 @@ export function Contact({
 
                   <div>
                     <label
-                      htmlFor="contact-budget"
+                      htmlFor="contact-location"
                       className="block text-xs font-medium tracking-[0.16em] text-[#D9C3A5] uppercase"
                     >
-                      Budget Range <span className="text-[#D9C3A5]/60">(Optional)</span>
+                      Location / Address <span className="text-[#F26118]">*</span>
                     </label>
-                    <select
-                      id="contact-budget"
-                      name="budget"
-                      value={values.budget}
-                      onChange={(e) =>
-                        setValues((prev) => ({ ...prev, budget: e.target.value }))
-                      }
+                    <input
+                      id="contact-location"
+                      name="location"
+                      type="text"
+                      required
+                      placeholder="City, venue, or shoot address"
+                      value={values.location}
+                      aria-invalid={Boolean(errors.location)}
+                      aria-describedby={errors.location ? 'error-location' : undefined}
+                      onChange={(e) => {
+                        setValues((prev) => ({ ...prev, location: e.target.value }));
+                        if (errors.location)
+                          setErrors((prev) => ({ ...prev, location: undefined }));
+                      }}
                       className={inputBaseClass}
-                    >
-                      <option value="">Select budget range</option>
-                      {BUDGET_RANGES.map((range) => (
-                        <option key={range} value={range}>
-                          {range}
-                        </option>
-                      ))}
-                    </select>
+                    />
+                    {errors.location && (
+                      <p id="error-location" className="mt-1.5 text-xs text-[#F26118]">
+                        {errors.location}
+                      </p>
+                    )}
                   </div>
                 </div>
 
@@ -264,7 +272,7 @@ export function Contact({
                     name="projectDetails"
                     rows={4}
                     required
-                    placeholder="Tell me about your story, shoot location, timeline, and goals..."
+                    placeholder="Tell me about your story, shoot timeline, and goals..."
                     value={values.projectDetails}
                     aria-invalid={Boolean(errors.projectDetails)}
                     aria-describedby={errors.projectDetails ? 'error-details' : undefined}

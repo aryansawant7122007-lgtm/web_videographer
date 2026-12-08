@@ -70,9 +70,9 @@ export function Navbar() {
 
             <a
               href="#contact"
-              className="whitespace-nowrap rounded-sm bg-[#F26118] px-3.5 py-2 text-xs font-bold tracking-[0.12em] text-[#F3ECE0] uppercase transition-colors duration-200 hover:bg-[#d95210] lg:px-4"
+              className="whitespace-nowrap rounded-sm bg-[#F26118] px-3.5 py-2 text-xs font-bold tracking-[0.12em] text-[#FFFFFF] uppercase transition-colors duration-200 hover:bg-[#d95210] lg:px-4"
             >
-              Let&apos;s Work Together
+              BOOK A SHOOT
             </a>
           </div>
 
@@ -107,9 +107,9 @@ export function Navbar() {
                 <a
                   href="#contact"
                   onClick={handleLinkClick}
-                  className="inline-flex w-full items-center justify-center rounded-sm bg-[#F26118] px-5 py-3 text-xs font-semibold tracking-[0.14em] text-[#F3ECE0] uppercase"
+                  className="inline-flex w-full items-center justify-center rounded-sm bg-[#F26118] px-5 py-3 text-xs font-bold tracking-[0.14em] text-[#FFFFFF] uppercase"
                 >
-                  Let&apos;s Work Together
+                  BOOK A SHOOT
                 </a>
               </li>
             </ul>

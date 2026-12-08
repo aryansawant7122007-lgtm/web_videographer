@@ -10,17 +10,6 @@ export const PROJECT_TYPES = [
 export type ProjectTypeOption = (typeof PROJECT_TYPES)[number];
 
 /**
- * Editable budget options. Update ranges or currency as needed.
- */
-export const BUDGET_RANGES = [
-  'Under ₹25,000',
-  '₹25,000 – ₹50,000',
-  '₹50,000 – ₹1,00,000',
-  '₹1,00,000+',
-  'Flexible / To be discussed',
-] as const;
-
-/**
  * Central configurable contact settings.
  * Set VITE_WHATSAPP_NUMBER in your environment (international format without + or spaces,
  * e.g. 918380909799) or update the default below.
@@ -34,7 +23,7 @@ export const CONTACT_CONFIG = {
 export interface WhatsAppMessageParams {
   name?: string;
   projectType?: string;
-  budget?: string;
+  location?: string;
   projectDetails?: string;
   selectedPackage?: string | null;
   selectedProject?: string | null;
@@ -52,7 +41,7 @@ export function buildWhatsAppUrl(params: WhatsAppMessageParams = {}): string {
     '',
     `Name: ${params.name?.trim() || ''}`,
     `Project Type: ${params.projectType?.trim() || ''}`,
-    `Budget: ${params.budget?.trim() || ''}`,
+    `Location / Address: ${params.location?.trim() || ''}`,
   ];
 
   if (params.selectedPackage) {
