@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { ArrowUp } from 'lucide-react';
 
 export function ScrollProgressCircle() {
   const [progress, setProgress] = useState(0);
@@ -34,9 +35,9 @@ export function ScrollProgressCircle() {
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       aria-label={`Page scroll progress ${progress}%, click to scroll to top`}
-      className="fixed bottom-5 left-5 z-40 flex h-14 w-14 cursor-pointer items-center justify-center rounded-full border border-[#111111]/12 bg-[#FAF6F0]/92 text-[#111111] shadow-sm backdrop-blur-md transition-transform duration-200 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118] sm:bottom-7 sm:left-7"
+      className="fixed bottom-4 left-4 z-40 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#111111]/12 bg-[#FAF6F0]/92 text-[#111111] shadow-sm backdrop-blur-md transition-transform duration-200 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26118] sm:bottom-7 sm:left-7 sm:h-12 sm:w-12"
     >
-      <svg className="h-14 w-14 -rotate-90" viewBox="0 0 52 52" aria-hidden="true">
+      <svg className="h-full w-full -rotate-90" viewBox="0 0 52 52" aria-hidden="true">
         <circle
           cx="26"
           cy="26"
@@ -58,9 +59,7 @@ export function ScrollProgressCircle() {
           className="transition-[stroke-dashoffset] duration-150 ease-out"
         />
       </svg>
-      <span className="absolute font-display text-[11px] font-bold text-[#111111]">
-        {progress}%
-      </span>
+      <ArrowUp className="absolute h-3.5 w-3.5 text-[#111111] sm:h-4 sm:w-4" aria-hidden="true" />
     </button>
   );
 }
