@@ -24,7 +24,6 @@ export function App() {
     typeof window !== 'undefined' ? window.location.pathname : '/'
   );
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
-  const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
   const [selectedService, setSelectedService] = useState<string | null>(null);
 
   useEffect(() => {
@@ -48,11 +47,6 @@ export function App() {
     contactEl?.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const handlePackageSelect = (packageName: string) => {
-    setSelectedPackage(packageName);
-    scrollToContact();
-  };
-
   const handleServiceInquire = (serviceTitle: string) => {
     setSelectedService(serviceTitle);
     scrollToContact();
@@ -69,16 +63,13 @@ export function App() {
         <SelectedWork onSelectProject={setActiveProject} />
         <Services onInquireService={handleServiceInquire} />
         <About />
-        <Packages
-          selectedPackage={selectedPackage}
-          onSelectPackage={handlePackageSelect}
-        />
+        <Packages />
         <FAQ />
         <Contact
-          selectedPackage={selectedPackage}
+          selectedPackage={null}
           selectedProject={null}
           selectedService={selectedService}
-          onClearPackage={() => setSelectedPackage(null)}
+          onClearPackage={() => {}}
           onClearProject={() => {}}
         />
       </main>
