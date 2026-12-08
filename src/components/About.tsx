@@ -5,17 +5,26 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden py-24 sm:py-32 lg:py-40"
+      className="relative overflow-hidden bg-[#F3ECE0]/40 py-24 backdrop-blur-[2px] sm:py-32 lg:py-40"
     >
-      {/* Background Photo */}
-      <div aria-hidden="true" className="absolute inset-0 z-0">
+      {/* Background Photo positioned on the right beside the text */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 right-0 z-0 w-full md:w-[65%] lg:w-[58%]"
+        style={{
+          WebkitMaskImage:
+            'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 18%, black 38%, black 100%)',
+          maskImage:
+            'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 18%, black 38%, black 100%)',
+        }}
+      >
         <img
           src="/dji.png"
           alt=""
           loading="lazy"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-[50%_20%]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#F3ECE0]/94 via-[#F3ECE0]/78 to-[#F3ECE0]/25" />
+        <div className="absolute inset-0 bg-[#F3ECE0]/70 md:bg-transparent" />
       </div>
 
       <Container className="relative z-10">
